@@ -189,6 +189,10 @@ After completing this project, learners should be able to:
 - **Excel Workbook:** `Excel_pr.1_Fundamental_Booster.xlsx`
 - **Documentation:** `README.md`
 
+## Explanation video : 
+
+https://drive.google.com/file/d/1zKczaIQdcX-jUpVj1DaezEcXyK_KxQ8p/view?usp=sharing
+
 ## 🙌 connect with me:
 
 Linkedin : www.linkedin.com/in/nisha-sonkusre-283526415
